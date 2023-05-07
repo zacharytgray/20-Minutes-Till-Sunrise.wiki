@@ -2,6 +2,7 @@
 - Zach: No libraries used
 - Aiden: Simple Urban Building Pack: https://assetstore.unity.com/packages/3d/environments/urban/simple-urban-buildings-pack-1-33563  
 Low Poly Street Pack: https://assetstore.unity.com/packages/3d/environments/urban/low-poly-street-pack-67475
+- Brandon: Zombie Sample: https://assetstore.unity.com/packages/3d/characters/humanoids/fantasy/character-pack-zombie-sample-131604
 
 **Class Assignments:**
 - Zach's classes: 
@@ -12,6 +13,10 @@ Bullet: Instantiates bullets and controls their movement and destruction.
 Shooter: Controls the gun, primarily where bullets spawn from and their initial direction.  
 - Aiden's classes: 
 TMTS: Manages the overall control of the gameplay scene and passes the score achieved to the game over screen.
+- Brandon's classes:
+ZombieCharacterControl: Makes the zombies walk toward the player wherever the player is.
+ZombieSpawner: For a single spawner, spawns the number of zombies you would like alive at a single time.
+ZombieManager: Controls the waves of zombies, respawning zombies after all were killed.
 
 
 **Code Organization (Paste UML Diagram):**
