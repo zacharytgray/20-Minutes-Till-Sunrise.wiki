@@ -20,7 +20,8 @@ ZombieManager: Controls the waves of zombies, respawning zombies after all were 
 
 
 **Code Organization:**
-![Game Design UML](https://user-images.githubusercontent.com/122414184/236729977-e3e75a76-bfca-46a0-95c0-1c88544d804c.png)
+![Game Design UML (1)](https://user-images.githubusercontent.com/122414184/236730091-4cd227db-6bab-4048-8685-c896c4cc45b2.png)
+
 
 **Coding Guidelines:** None
 
