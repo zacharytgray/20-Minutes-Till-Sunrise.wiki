@@ -3,6 +3,7 @@
 - Aiden: Simple Urban Building Pack: https://assetstore.unity.com/packages/3d/environments/urban/simple-urban-buildings-pack-1-33563  
 Low Poly Street Pack: https://assetstore.unity.com/packages/3d/environments/urban/low-poly-street-pack-67475
 - Brandon: Zombie Sample: https://assetstore.unity.com/packages/3d/characters/humanoids/fantasy/character-pack-zombie-sample-131604
+- Bryson: No libraries used
 
 **Class Assignments:**
 - Zach's classes: 
@@ -17,6 +18,11 @@ TMTS: Manages the overall control of the gameplay scene and passes the score ach
 ZombieCharacterControl: Makes the zombies walk toward the player wherever the player is.
 ZombieSpawner: For a single spawner, spawns the number of zombies you would like alive at a single time.
 ZombieManager: Controls the waves of zombies, respawning zombies after all were killed.
+- Bryson's classes:
+ButtonPress: Handled the functionality of the title & game over screen buttons
+GlobalGameOver: Handled methods related to the passing of the final score to the game-over screen
+ScenesManeger: Handled methods related to transitioning from one scene to the next
+GlobalValues & ScoreTracker: Debug classes used for testing the title & game-over UI
 
 
 **Code Organization:**
