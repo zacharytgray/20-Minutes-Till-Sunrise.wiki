@@ -19,7 +19,8 @@ ZombieSpawner: For a single spawner, spawns the number of zombies you would like
 ZombieManager: Controls the waves of zombies, respawning zombies after all were killed.
 
 
-**Code Organization (Paste UML Diagram):**
+**Code Organization:**
+![Game Design UML](https://user-images.githubusercontent.com/122414184/236729977-e3e75a76-bfca-46a0-95c0-1c88544d804c.png)
 
 **Coding Guidelines:** None
 
